@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Déclaration en douane à l’exportation en Chine, déposée par nos soins avec la facture commerciale, la liste de colisage et les licences éventuellement requises pour…" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="icon" type="image/webp" href="/assets/logo-icon.webp"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<title>Dédouanement — DS Worldwide Logistics (Xiamen) Co., Ltd.</title>
+<style>
+:root{
+  --bg:#ffffff; --soft:#f2f7fa; --soft2:#e8f3f9; --panel:#ffffff;
+  --ink:#16232b; --ink2:#3f505b; --ink3:#67777f;
+  --line:#ccd6dc; --line2:#e3eaee;
+  --brand:#0099D9; --brand-dark:#0077ac; --brand-deep:#00587e;
+  --link:#0099D9;
+  --btn:#0099D9; --btn-hover:#0077ac;
+  --ok-bg:#eaf3ec; --ok-ink:#174d29; --ok-line:#9dbfa8;
+  --err-bg:#fbeeee; --err-ink:#7a1d1d; --err-line:#d9a3a3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans", Arial, Helvetica, sans-serif;font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+a:hover{text-decoration:underline}
+h1,h2,h3{font-family:"Public Sans", Arial, Helvetica, sans-serif;line-height:1.2;margin:0;color:var(--ink);font-weight:800}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{scroll-margin-top:84px}
+.sec-body{padding:52px 0 64px}
+.lede{color:var(--ink2);max-width:820px;margin-bottom:26px;font-size:17.5px}
+.small{font-size:14px;color:var(--ink2)}
+.sub-head{font-size:24px;margin:46px 0 14px;font-weight:800}
+.sub-head:first-of-type{margin-top:0}
+
+/* photo bands with blue title bars */
+.band{position:relative;overflow:hidden;background:var(--brand-deep)}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.band{height:300px;display:flex;align-items:flex-end}
+.band-bar{position:relative;width:100%;background:var(--brand);color:#fff}
+.band-in{display:flex;align-items:center;gap:18px;padding-top:20px;padding-bottom:20px}
+.band-num{font-size:17px;font-weight:800;color:#fff;border:2px solid rgba(255,255,255,.85);padding:2px 10px;line-height:1.5;flex:none;border-radius:4px}
+.band-bar h2{color:#fff;font-size:38px;letter-spacing:-.01em}
+.band-hero{height:480px;align-items:stretch}
+.band-hero .band-shade{position:absolute;inset:0;background:rgba(0,43,66,.48)}
+.band-hero-in{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-top:40px;padding-bottom:44px;width:100%}
+.band-kicker{display:inline-flex;align-items:center;gap:12px;color:#fff;font-weight:700;font-size:16px;margin-bottom:14px}
+.band-kicker .band-num{font-size:15px}
+.band-hero h1{color:#fff;font-size:46px;letter-spacing:-.015em;max-width:900px;text-shadow:0 1px 10px rgba(0,30,48,.35)}
+@media(max-width:760px){
+  .band{height:210px}
+  .band-bar h2{font-size:27px}
+  .band-in{padding-top:14px;padding-bottom:14px;gap:12px}
+  .band-hero{height:340px}
+  .band-hero h1{font-size:29px}
+  .band-hero-in{padding-bottom:30px}
+}
+
+/* top */
+.topbar{background:var(--brand-deep);color:#fff;font-size:14px}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}
+.lang-menu{position:relative}
+.lang-btn{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;color:#fff;font-weight:700}
+.lang-btn::-webkit-details-marker{display:none}
+.lang-btn .flag{width:19px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.4)}
+.lang-caret{font-size:10px;color:#bcd9ea}
+.lang-list{position:absolute;top:calc(100% + 8px);left:0;background:#fff;border-radius:8px;box-shadow:0 10px 30px rgba(3,34,54,.28);padding:6px;min-width:176px;z-index:80}
+.topbar .lang-list a{display:flex;align-items:center;gap:8px;color:#17394f;font-weight:600;padding:7px 9px;border-radius:6px;margin:0}
+.lang-list a:hover{background:#eef5fa}
+.lang-list a .flag{width:19px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.lang-list a[aria-current="true"]{background:#e8f2f9}
+html[dir="rtl"] .lang-list{left:auto;right:0}
+.topbar a:hover{text-decoration:underline}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.h-members{display:flex;gap:18px;align-items:flex-start;border-left:1px solid #dbe5ec;padding-left:18px;margin-right:auto}
+.h-member{display:inline-flex;flex-direction:column;align-items:center;gap:3px}
+.h-member img{height:30px;width:auto;display:block}
+.h-member img.seal{height:32px;border-radius:50%}
+.h-member span{font-size:9.5px;color:#7d99a9;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.header-in{display:flex;align-items:center;gap:16px;padding-top:13px;padding-bottom:13px}
+.brand{color:var(--ink);text-decoration:none;line-height:1.2;flex:none;min-width:0}
+.brand:hover{text-decoration:none}
+.brand-logo{display:block;height:46px;width:auto;max-width:100%}
+nav.main{display:flex;gap:2px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:700;padding:9px 10px;min-height:42px;display:inline-flex;align-items:center;border-radius:6px}
+nav.main a:hover{color:var(--brand);text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--brand);cursor:pointer;text-decoration:none;font-weight:700;font-size:16px;padding:11px 22px;border-radius:6px;min-height:46px;line-height:1.3;background:var(--btn);color:#fff;transition:background .15s ease}
+.btn:hover{background:var(--btn-hover);text-decoration:none}
+.btn-white{background:#fff;color:var(--brand)}
+.btn-white:hover{background:var(--soft)}
+.btn-sm{padding:8px 15px;min-height:40px;font-size:14.5px}
+.menu-btn{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:6px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn svg{width:22px;height:22px}
+.mobile-nav{display:none;border-top:1px solid var(--line2);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:flex;align-items:center;min-height:48px;padding:6px 18px;color:var(--ink);text-decoration:none;font-weight:700;border-bottom:1px solid var(--line2);font-size:16px}
+@media(max-width:900px){ nav.main{display:none} .menu-btn{display:inline-flex} .brand-logo{height:36px} }
+
+/* home */
+.home-grid{display:grid;grid-template-columns:1.5fr .95fr;gap:36px;align-items:start}
+.positioning{font-size:20px;line-height:1.55;color:var(--ink);max-width:680px;margin-bottom:16px}
+.home p.body{color:var(--ink2);margin-bottom:14px;max-width:680px}
+.home p.body strong{color:var(--ink)}
+.contact-strip{border:1px solid var(--line);border-radius:8px;margin-top:22px;background:#fff}
+.contact-strip .cs-row{display:flex;flex-wrap:wrap;gap:8px 28px;padding:13px 16px}
+.contact-strip .cs-item{font-size:15.5px;color:var(--ink2)}
+.contact-strip .cs-item b{color:var(--ink)}
+.contact-strip .cs-item a{font-weight:700}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.facts{border:1px solid var(--line);border-radius:10px;background:var(--soft);overflow:hidden}
+.facts h3{background:var(--brand);color:#fff;padding:12px 16px;font-size:16px}
+.facts dl{margin:0;padding:8px 16px 14px}
+.facts dt{font-weight:700;font-size:13.5px;color:var(--ink2);margin-top:11px;text-transform:uppercase;letter-spacing:.04em}
+.facts dt:first-child{margin-top:4px}
+.facts dd{margin:2px 0 0;font-size:15.5px}
+.facts dd a{font-weight:700}
+.home-photo{margin:36px 0 0}
+.home-photo img{width:100%;height:320px;object-fit:cover;display:block;border-radius:10px}
+.home-photo figcaption{font-size:14px;color:var(--ink2);padding:9px 2px 0}
+@media(max-width:860px){ .home-grid{grid-template-columns:1fr} .home-photo img{height:220px} }
+
+/* about */
+.about-cols{max-width:860px}
+.about-cols p{color:var(--ink2);margin-bottom:14px}
+.about-cols p strong{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;padding:30px 28px;background:var(--soft);border-radius:10px}
+.stat .stat-num{display:block;font-size:42px;font-weight:800;color:var(--brand);line-height:1.1;letter-spacing:-.01em}
+.stat .stat-label{display:block;margin-top:6px;font-size:15px;color:var(--ink2);line-height:1.45}
+@media(max-width:860px){ .about-cols{grid-template-columns:1fr} .stats{grid-template-columns:1fr 1fr;padding:22px 18px} .stat .stat-num{font-size:32px} }
+.kv{width:100%;border-collapse:collapse;font-size:15.5px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kv th{width:150px;background:var(--soft);border-bottom:1px solid var(--line2);border-right:1px solid var(--line2);text-align:left;vertical-align:top;padding:10px 14px;font-size:14.5px}
+.kv td{border-bottom:1px solid var(--line2);padding:10px 14px;color:var(--ink2);vertical-align:top}
+.kv tr:last-child th,.kv tr:last-child td{border-bottom:0}
+@media(max-width:560px){ .kv th{width:112px} }
+
+/* services grid */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.svc-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s ease, box-shadow .15s ease}
+.svc-card:hover{border-color:var(--brand);box-shadow:0 6px 22px rgba(0,64,94,.10)}
+.svc-card img.svc-photo{width:100%;height:200px;object-fit:cover;display:block}
+.svc-card .svc-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.svc-card h3{font-size:21px}
+.svc-card .svc-note{font-size:14.5px;color:var(--brand-dark);font-weight:700;margin-top:4px}
+.svc-card p.svc-line{color:var(--ink2);margin-top:10px}
+ul.svc-includes{margin:12px 0 4px;padding-left:20px;color:var(--ink2)}
+ul.svc-includes li{margin:5px 0}
+ul.svc-includes li::marker{color:var(--brand);font-weight:700}
+.svc-link{display:inline-block;margin-top:auto;padding-top:14px;font-weight:700;font-size:15.5px}
+.section-cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.section-cta p{color:var(--ink2);font-size:15.5px}
+@media(max-width:820px){ .svc-grid{grid-template-columns:1fr} .svc-card img.svc-photo{height:190px} }
+
+/* steps */
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:step}
+ol.steps li{display:grid;grid-template-columns:56px 230px 1fr;gap:18px;padding:22px 4px;border-bottom:1px solid var(--line2);align-items:start}
+ol.steps li:first-child{padding-top:6px}
+ol.steps li:last-child{border-bottom:0}
+ol.steps .num{font-weight:800;color:#fff;background:var(--brand);font-size:20px;width:46px;height:46px;border-radius:8px;display:flex;align-items:center;justify-content:center;line-height:1}
+ol.steps .st{font-weight:800;font-size:17.5px;line-height:1.35;padding-top:9px}
+ol.steps .sd{color:var(--ink2);font-size:16px;padding-top:8px}
+@media(max-width:700px){ ol.steps li{grid-template-columns:46px 1fr;gap:12px} ol.steps .num{width:38px;height:38px;font-size:17px} ol.steps .st{padding-top:5px} ol.steps .sd{grid-column:2;padding-top:2px} }
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:820px){ .two-col{grid-template-columns:1fr} }
+.doc-box{background:var(--soft);border-radius:10px;padding:20px 22px}
+.doc-box h3{margin-bottom:8px;font-size:18px}
+.doc-box ul{margin:6px 0 0;padding-left:20px;color:var(--ink2)}
+.doc-box li{margin:4px 0}
+.doc-box li::marker{color:var(--brand)}
+.doc-box p{color:var(--ink2)}
+.note-line{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--soft2);color:var(--ink2);font-size:16px;margin:22px 0 0}
+.note-line strong{color:var(--ink)}
+
+/* forms */
+label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+label .req{color:#b3541e}
+input[type=text],input[type=email],input[type=tel],input[type=number],select,textarea{width:100%;background:#fff;color:var(--ink);border:1px solid #9aa7ae;border-radius:6px;padding:10px 12px;font:inherit;font-size:16px;min-height:46px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.quote-box{border:1px solid var(--line);border-radius:12px;padding:28px;background:#fff}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.f-full{grid-column:1/-1}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:14px 16px 16px;margin:20px 0 0}
+legend{font-weight:700;font-size:15px;padding:0 6px}
+.seg{display:flex;flex-wrap:wrap;gap:9px}
+.seg label{display:inline-flex;align-items:center;gap:7px;border:1px solid #9aa7ae;border-radius:6px;padding:9px 13px;cursor:pointer;margin:0;min-height:44px;font-weight:400;font-size:15px;background:#fff}
+.seg label:has(input:checked){border-color:var(--brand);background:var(--soft);font-weight:700}
+.seg input{width:16px;height:16px;accent-color:var(--brand)}
+.cont-row{display:grid;grid-template-columns:1.2fr .7fr auto;gap:10px;align-items:end;margin-top:10px}
+.cont-row:first-of-type{margin-top:2px}
+.icon-btn{background:#fff;border:1px solid #9aa7ae;color:var(--ink);border-radius:6px;width:44px;height:44px;cursor:pointer;font-size:20px;line-height:1}
+.hint{color:var(--ink3);font-size:13.5px;margin-top:5px;font-weight:400}
+.form-note{color:var(--ink2);font-size:15px;margin-top:16px}
+.success{display:none;background:var(--ok-bg);border:1px solid var(--ok-line);color:var(--ok-ink);padding:20px;border-radius:8px}
+.success.show{display:block}
+.success h3{color:var(--ok-ink);margin-bottom:6px}
+.success p{margin-top:6px}
+.success .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.err{display:none;background:var(--err-bg);border:1px solid var(--err-line);color:var(--err-ink);padding:11px 15px;margin-bottom:16px;font-size:15px;border-radius:8px}
+.err.show{display:block}
+.track-box{border:1px solid var(--line);border-radius:10px;padding:20px;background:#fff}
+.callback-box{border:1px solid var(--brand);border-radius:12px;padding:22px 24px;background:var(--soft);margin-bottom:8px}
+.callback-box .cb-grid{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:16px;align-items:end}
+@media(max-width:820px){ .callback-box .cb-grid{grid-template-columns:1fr} .callback-box{padding:18px 16px} }
+@media(max-width:640px){ .f-grid{grid-template-columns:1fr} .quote-box{padding:18px 15px} .cont-row{grid-template-columns:1fr 1fr auto} }footer{margin-top:0;background:var(--brand);color:#eaf6fc;padding:44px 0 26px;font-size:15px}
+footer .f-cols{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:32px}
+footer h3{font-size:16.5px;margin-bottom:10px;color:#fff}
+footer h3.f-brand{display:flex;align-items:center;gap:11px;font-size:18px}
+footer h3.f-brand img{height:34px;width:auto;display:block;flex:none;background:#fff;border-radius:6px;padding:3px 4px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:4px 0}
+footer li a{display:inline-flex;align-items:center;min-height:30px}
+footer .f-bottom{border-top:1px solid rgba(255,255,255,.35);margin-top:26px;padding-top:16px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;font-size:13.5px;color:#d8f0fa}
+@media(max-width:860px){ footer .f-cols{grid-template-columns:1fr} }
+.float-quote{position:fixed;right:14px;bottom:14px;z-index:50;box-shadow:0 4px 16px rgba(0,50,75,.3)}
+@media(min-width:901px){ .float-quote{display:none} }
+</style>
+<link rel="alternate" hreflang="en" href="https://dswlog.com/services/customs-clearance/" />
+<link rel="alternate" hreflang="es" href="https://dswlog.com/es/services/customs-clearance/" />
+<link rel="alternate" hreflang="pt" href="https://dswlog.com/pt/services/customs-clearance/" />
+<link rel="alternate" hreflang="fr" href="https://dswlog.com/fr/services/customs-clearance/" />
+<link rel="alternate" hreflang="ar" href="https://dswlog.com/ar/services/customs-clearance/" />
+<link rel="alternate" hreflang="x-default" href="https://dswlog.com/services/customs-clearance/" />
+<link rel="canonical" href="https://dswlog.com/fr/services/customs-clearance/"><meta property="og:type" content="website"><meta property="og:site_name" content="DS Worldwide Logistics"><meta property="og:title" content="Dédouanement — DS Worldwide Logistics (Xiamen) Co., Ltd."><meta property="og:description" content="Déclaration en douane à l’exportation en Chine, déposée par nos soins avec la facture commerciale, la liste de colisage et les licences éventuellement requises pour…"><meta property="og:url" content="https://dswlog.com/fr/services/customs-clearance/"><meta property="og:image" content="https://dswlog.com/assets/og-share.jpg"><meta property="og:locale" content="fr_FR"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DS Worldwide Logistics (Xiamen) Co., Ltd.","alternateName":"厦门德仕物流有限公司","url":"https://dswlog.com/","logo":"https://dswlog.com/assets/og-image.png","foundingDate":"2017","email":"info@dswlog.com","telephone":"+86 592 2630828","address":{"@type":"PostalAddress","streetAddress":"Unit 511, Building A, Free Trade Financial Center, No.7 Yunan 4th Road, Xiamen Area (Bonded Zone), China (Fujian) Pilot Free Trade Zone","addressLocality":"Xiamen","postalCode":"361006","addressCountry":"CN"},"contactPoint":[{"@type":"ContactPoint","telephone":"+86 592 2630828","contactType":"customer service","email":"info@dswlog.com"},{"@type":"ContactPoint","telephone":"+86 592 2631056","contactType":"sales","email":"quotes@dswlog.com"}]}</script></head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <details class="lang-menu"><summary class="lang-btn"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="6.7" height="14" fill="#0055A4"/><rect x="6.7" width="6.6" height="14" fill="#fff"/><rect x="13.3" width="6.7" height="14" fill="#EF4135"/></svg><span>Français</span><span class="lang-caret">▾</span></summary><div class="lang-list"><a href="/"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#012169"/><path d="M0 0L20 14M20 0L0 14" stroke="#fff" stroke-width="2.8"/><path d="M0 0L20 14M20 0L0 14" stroke="#C8102E" stroke-width="1.1"/><path d="M10 0V14M0 7H20" stroke="#fff" stroke-width="4.6"/><path d="M10 0V14M0 7H20" stroke="#C8102E" stroke-width="2.6"/></svg><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#fff"/><g fill="#B22234"><rect width="20" height="2"/><rect y="4" width="20" height="2"/><rect y="8" width="20" height="2"/><rect y="12" width="20" height="2"/></g><rect width="9.5" height="7.5" fill="#3C3B6E"/><g fill="#fff"><circle cx="1.7" cy="1.7" r=".85"/><circle cx="4.7" cy="1.7" r=".85"/><circle cx="7.7" cy="1.7" r=".85"/><circle cx="1.7" cy="3.8" r=".85"/><circle cx="4.7" cy="3.8" r=".85"/><circle cx="7.7" cy="3.8" r=".85"/><circle cx="1.7" cy="5.9" r=".85"/><circle cx="4.7" cy="5.9" r=".85"/><circle cx="7.7" cy="5.9" r=".85"/></g></svg>English</a><a href="/es/"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#AA151B"/><rect y="3.5" width="20" height="7" fill="#F1BF00"/></svg>Español</a><a href="/pt/"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="8" height="14" fill="#046A38"/><rect x="8" width="12" height="14" fill="#DA291C"/><circle cx="8" cy="7" r="2.8" fill="#FFE900" stroke="#000" stroke-width=".4"/></svg>Português</a><a href="/fr/" aria-current="true"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="6.7" height="14" fill="#0055A4"/><rect x="6.7" width="6.6" height="14" fill="#fff"/><rect x="13.3" width="6.7" height="14" fill="#EF4135"/></svg>Français</a><a href="/ar/"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="4.7" fill="#00732F"/><rect y="4.7" width="20" height="4.6" fill="#fff"/><rect y="9.3" width="20" height="4.7" fill="#000"/><rect width="6.5" height="14" fill="#FF0000"/></svg>العربية</a></div></details>
+    <span>E-mail : <a href="mailto:info@dswlog.com">info@dswlog.com</a> &nbsp;·&nbsp; Tél. : <a style="text-decoration:none" href="tel:+865922630828">+86 592 2630828</a> / <a style="text-decoration:none" href="tel:+865922631056">+86 592 2631056</a> &nbsp;·&nbsp; WhatsApp : <a href="https://wa.me/8615980996806?text=Hello%20DS%20Worldwide%20Logistics%2C%20I%20would%20like%20to%20ask%20about%20a%20shipment%20from%20China." target="_blank" rel="noopener">+86 159 8099 6806</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="/fr/#home" aria-label="DS Worldwide Logistics — accueil">
+      <img class="brand-logo" src="/assets/logo-horizontal.webp" alt="DS Worldwide Logistics" width="142" height="46" />
+    </a>
+      <div class="h-members" aria-label="Affiliations"><span class="h-member"><img src="/assets/wca-china-global.webp" alt="WCA China Global" /><span>WCA ID: 134301</span></span><span class="h-member"><img class="seal" src="/assets/fmc-seal.webp" alt="FMC" /><span>FMC ID: 031692</span></span></div>
+    <nav class="main" aria-label="Navigation principale">
+      <a href="/fr/#home">Accueil</a>
+      <a href="/fr/#about">À propos</a>
+      <a href="/fr/#services">Services</a>
+      <a href="/fr/#process">Fonctionnement</a>
+      <a href="/fr/#contact">Contact</a>
+      <a class="btn btn-sm" href="/fr/#quote">Demander une cotation</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile">
+    <a href="/fr/#home">Accueil</a>
+    <a href="/fr/#about">À propos</a>
+    <a href="/fr/#services">Services</a>
+    <a href="/fr/#process">Fonctionnement</a>
+    <a href="/fr/#tracking">Suivi d’expédition</a>
+    <a href="/fr/#quote">Demander une cotation</a>
+    <a href="/fr/#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="services"><div class="wrap sec-body"><p class="lede"><a href="/fr/#services">Services</a></p><article class="svc-card">
+          <img class="svc-photo" src="/assets/photo-10.webp" alt="Agents vérifiant des documents près de conteneurs empilés dans un terminal" />
+          <div class="svc-body">
+            <h3>Dédouanement</h3>
+            <p class="svc-note">Côté export en Chine</p>
+            <p class="svc-line">Déclaration en douane à l’exportation en Chine, déposée par nos soins avec la facture commerciale, la liste de colisage et les licences éventuellement requises pour les marchandises ; le dédouanement à l’import à destination dépend des conditions commerciales convenues.</p>
+            <ul class="svc-includes">
+              <li>Déclaration en douane à l’exportation en Chine, déposée par nos soins</li>
+              <li>Déposée avec la facture commerciale, la liste de colisage et les licences éventuellement requises</li>
+              <li>Le dédouanement à l’import à destination dépend des conditions commerciales convenues</li>
+            </ul>
+            <a class="svc-link" href="/fr/#quote">Se renseigner sur une expédition →</a>
+          </div>
+        </article><h2 style="margin-top:36px">Autres services</h2><ul><li><a href="/fr/services/fcl/">Fret maritime FCL depuis la Chine</a></li><li><a href="/fr/services/lcl/">Groupage LCL depuis la Chine</a></li><li><a href="/fr/services/nomination-handling/">Traitement des expéditions nominées</a></li><li><a href="/fr/services/project-cargo/">Cargaisons projet / hors gabarit (OOG)</a></li><li><a href="/fr/services/air-freight/">Fret aérien depuis la Chine</a></li><li><a href="/fr/services/door-to-door/">Porte-à-porte</a></li><li><a href="/fr/services/vendor-management/">Chaîne d’approvisionnement / gestion des fournisseurs</a></li></ul></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-cols">
+      <div>
+        <h3 class="f-brand"><img loading="lazy" src="/assets/logo-icon.webp" alt="" width="25" height="28" /> DS Worldwide Logistics</h3>
+        <p>DS Worldwide Logistics (Xiamen) Co., Ltd.</p>
+        <p style="margin-top:10px">Unit 511, Building A, Free Trade Financial Center, No. 7 Yunan 4th Road, Xiamen Area (Bonded Zone), China (Fujian) Pilot Free Trade Zone, Xiamen 361006, China</p>
+        <p style="margin-top:10px">E-mail : <a href="mailto:info@dswlog.com">info@dswlog.com</a><br />Téléphone : <a style="text-decoration:none" href="tel:+865922630828">+86 592 2630828</a> / <a style="text-decoration:none" href="tel:+865922631056">+86 592 2631056</a><br />WhatsApp : <a href="https://wa.me/8615980996806?text=Hello%20DS%20Worldwide%20Logistics%2C%20I%20would%20like%20to%20ask%20about%20a%20shipment%20from%20China." target="_blank" rel="noopener">+86 159 8099 6806</a></p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="/fr/#services">Fret maritime FCL</a></li>
+          <li><a href="/fr/#services">Groupage LCL</a></li>
+          <li><a href="/fr/#services">Traitement des expéditions nominées</a></li>
+          <li><a href="/fr/#services">Cargaisons projet / hors gabarit (OOG)</a></li>
+          <li><a href="/fr/#services">Fret aérien</a></li>
+          <li><a href="/fr/#services">Dédouanement</a></li>
+          <li><a href="/fr/#services">Porte-à-porte</a></li>
+          <li><a href="/fr/#services">Chaîne d’approvisionnement / gestion des fournisseurs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Informations</h3>
+        <ul>
+          <li><a href="/fr/#about">À propos</a></li>
+          <li><a href="/fr/#process">Fonctionnement et couverture</a></li>
+          <li><a href="/fr/#tracking">Suivi d’expédition</a></li>
+          <li><a href="/fr/#quote">Demander une cotation</a></li>
+          <li><a href="/fr/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 DS Worldwide Logistics (Xiamen) Co., Ltd.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="btn float-quote" href="/fr/#quote">Demander une cotation</a>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mobileNav');
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); } });
+
+  document.getElementById('callbackForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var err=document.getElementById('callbackErr');
+    var name=document.getElementById('cbName').value.trim();
+    var phone=document.getElementById('cbPhone').value.trim();
+    var note=document.getElementById('cbNote').value.trim();
+    var missing=[];
+    if(!name)missing.push('your name');
+    if(!phone)missing.push('your phone or WhatsApp number');
+    if(missing.length){
+      err.textContent='Please complete: '+missing.join(', ')+'.';
+      err.classList.add('show');
+      err.scrollIntoView({behavior:'smooth',block:'center'});
+      return;
+    }
+    err.classList.remove('show');
+    var body='Hello DS Worldwide Logistics team,\n\nPlease call me back.\n\nName: '+name+'\nPhone / WhatsApp: '+phone+(note?'\nNote: '+note:'')+'\n\nThank you.';
+    window.location.href='mailto:quotes@dswlog.com?subject='+encodeURIComponent('Call back request')+'&body='+encodeURIComponent(body);
+  });
+
+  document.getElementById('trackForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var bl=document.getElementById('blNumber').value.trim();
+    var co=document.getElementById('trackCompany').value.trim();
+    var subject='Tracking request'+(bl?' — B/L '+bl:'');
+    var body='Hello DS Worldwide Logistics team,\n\nPlease send me the latest status of my shipment.\n\nB/L number: '+(bl||'(see subject)')+(co?'\nCompany: '+co:'')+'\n\nThank you.';
+    window.location.href='mailto:info@dswlog.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
+
+  var rows=document.getElementById('contRows');
+  document.getElementById('addCont').addEventListener('click',function(){
+    var row=rows.querySelector('.cont-row').cloneNode(true);
+    row.querySelector('.c-qty').value=1;
+    var rm=row.querySelector('.icon-btn'); rm.style.visibility='visible';
+    rm.addEventListener('click',function(){ row.remove(); });
+    rows.appendChild(row);
+  });
+
+  function val(id){ return document.getElementById(id).value.trim(); }
+
+  document.getElementById('quoteForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var err=document.getElementById('formErr');
+    var name=val('qName'), company=val('qCompany'), email=val('qEmail'),
+        phone=val('qPhone'), pol=val('qPOL'), pod=val('qPOD'),
+        cargo=val('qCargo'), term=val('qTerm'), when=val('qWhen'), remarks=val('qRemarks');
+    var loadType=(document.querySelector('input[name="loadType"]:checked')||{}).value||'FCL';
+    var missing=[];
+    if(!name)missing.push('your name');
+    if(!company)missing.push('your company');
+    if(!email||email.indexOf('@')<0)missing.push('a valid business email');
+    if(!pol)missing.push('port of loading');
+    if(!pod)missing.push('port of discharge');
+    if(!cargo)missing.push('cargo description');
+    if(missing.length){
+      err.textContent='Please complete: '+missing.join(', ')+'.';
+      err.classList.add('show');
+      err.scrollIntoView({behavior:'smooth',block:'center'});
+      return;
+    }
+    err.classList.remove('show');
+    var conts=[];
+    rows.querySelectorAll('.cont-row').forEach(function(r){
+      conts.push(r.querySelector('.c-qty').value+' x '+r.querySelector('.c-type').value);
+    });
+    var lines=[
+      'Name: '+name,'Company: '+company,'Business email: '+email,
+      phone?('Phone / WhatsApp: '+phone):null,
+      'Port of Loading (POL): '+pol,'Port of Discharge (POD): '+pod,
+      'Service required: '+loadType,
+      (loadType==='FCL'||loadType==='Nomination Handling')?('Containers: '+conts.join(', ')):null,
+      'Cargo: '+cargo,'Trade term: '+term,
+      when?('Cargo ready / expected shipping time: '+when):null,
+      remarks?('Remarks: '+remarks):null
+    ].filter(Boolean);
+    var subject='Freight quote enquiry — '+pol+' to '+pod+' ('+loadType+') — '+company;
+    document.getElementById('mailtoBtn').href='mailto:quotes@dswlog.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hello DS Worldwide Logistics team,\n\nPlease quote the following shipment:\n\n'+lines.join('\n')+'\n\nThank you.');
+    document.getElementById('successSummary').textContent='Enquiry: '+pol+' to '+pod+' · '+loadType+((loadType==='FCL'||loadType==='Nomination Handling')?' · '+conts.join(', '):'')+' · '+cargo+' · '+term+'. We will reply to '+email+'.';
+    document.getElementById('quoteForm').style.display='none';
+    var s=document.getElementById('quoteSuccess'); s.classList.add('show');
+    s.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+  document.getElementById('editAgain').addEventListener('click',function(){
+    document.getElementById('quoteSuccess').classList.remove('show');
+    var f=document.getElementById('quoteForm'); f.style.display='block';
+    f.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+})();
+</script>
+<!-- Default Statcounter code for DSW https://dswlog.com -->
+<script type="text/javascript">
+var sc_project=13381419;
+var sc_invisible=1;
+var sc_security="3676db92";
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js" async></script>
+<noscript><div class="statcounter"><a title="web counter"
+href="https://statcounter.com/" target="_blank"><img class="statcounter"
+src="https://c.statcounter.com/13381419/0/3676db92/1/" alt="web counter"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+</body>
+</html>
